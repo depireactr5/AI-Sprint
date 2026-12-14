@@ -1,0 +1,640 @@
+{
+  "categories": [
+    {
+      "id": "eyewear",
+      "name": "Eyewear",
+      "shortName": "Glasses",
+      "description": "Sunglasses and optical frames, fitted to your face shape in real time.",
+      "image": "img/p-aviator.webp",
+      "banner": "img/cat-eyewear-banner.webp",
+      "subcategories": [
+        "Sunglasses",
+        "Optical",
+        "Blue-light",
+        "Cat-eye",
+        "Aviator"
+      ]
+    },
+    {
+      "id": "earrings",
+      "name": "Earrings",
+      "shortName": "Earrings",
+      "description": "Hoops, drops and studs that move with you on camera.",
+      "image": "img/p-hoops.webp",
+      "banner": "img/look2.webp",
+      "subcategories": [
+        "Hoops",
+        "Drops",
+        "Studs",
+        "Pearls"
+      ]
+    },
+    {
+      "id": "necklaces",
+      "name": "Necklaces",
+      "shortName": "Necklaces",
+      "description": "Dainty chains and statement pendants, layered live.",
+      "image": "img/p-flower.webp",
+      "banner": "img/look3.webp",
+      "subcategories": [
+        "Pendants",
+        "Layered",
+        "Chokers",
+        "Gold"
+      ]
+    },
+    {
+      "id": "makeup",
+      "name": "Makeup",
+      "shortName": "Makeup",
+      "description": "Lip, cheek and eye shades matched to your skin tone by AI.",
+      "image": "img/p-lipstick.webp",
+      "banner": "img/look1.webp",
+      "subcategories": [
+        "Lips",
+        "Cheeks",
+        "Eyes",
+        "Gloss"
+      ]
+    },
+    {
+      "id": "rings",
+      "name": "Rings",
+      "shortName": "Rings",
+      "description": "Fine rings in gold and rose, sized with confidence.",
+      "image": "img/p-ring.webp",
+      "banner": "img/look2.webp",
+      "subcategories": [
+        "Solitaire",
+        "Stacking",
+        "Gemstone"
+      ]
+    },
+    {
+      "id": "hair",
+      "name": "Hair Accessories",
+      "shortName": "Hair",
+      "description": "Claws, pins and bands to finish the look.",
+      "image": "img/p-clip.webp",
+      "banner": "img/look3.webp",
+      "subcategories": [
+        "Claw clips",
+        "Pins",
+        "Bands"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "sol-aviator",
+      "name": "Solène Aviator",
+      "category": "eyewear",
+      "subcategory": "Aviator",
+      "price": 128,
+      "oldPrice": 160,
+      "rating": 4.8,
+      "reviewCount": 412,
+      "badge": "Bestseller",
+      "isNew": false,
+      "image": "img/p-aviator.webp",
+      "images": [
+        "img/p-aviator.webp",
+        "img/m-aviator.webp",
+        "img/cat-eyewear-banner.webp"
+      ],
+      "colors": [
+        {
+          "name": "Gold / Brown",
+          "hex": "#C8A165"
+        },
+        {
+          "name": "Rose / Pink",
+          "hex": "#E9A3B4"
+        },
+        {
+          "name": "Silver / Grey",
+          "hex": "#B9B9C2"
+        }
+      ],
+      "fit": "Oval · Heart · Square",
+      "tryOn": {
+        "type": "glasses",
+        "model": "models/glasses/sol-aviator.glb",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "mila-cateye",
+      "name": "Mila Cat-Eye",
+      "category": "eyewear",
+      "subcategory": "Cat-eye",
+      "price": 112,
+      "oldPrice": null,
+      "rating": 4.7,
+      "reviewCount": 268,
+      "badge": "Trending",
+      "isNew": true,
+      "image": "img/p-cateye.webp",
+      "images": [
+        "img/p-cateye.webp",
+        "img/look1.webp",
+        "img/cat-eyewear-banner.webp"
+      ],
+      "colors": [
+        {
+          "name": "Tortoise",
+          "hex": "#7A4A2A"
+        },
+        {
+          "name": "Noir",
+          "hex": "#1E1A1C"
+        },
+        {
+          "name": "Blush",
+          "hex": "#E9B7C2"
+        }
+      ],
+      "fit": "Round · Oval",
+      "tryOn": {
+        "type": "glasses",
+        "model": "models/glasses/mila-cateye.glb",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "aria-round",
+      "name": "Aria Round Optical",
+      "category": "eyewear",
+      "subcategory": "Optical",
+      "price": 96,
+      "oldPrice": null,
+      "rating": 4.6,
+      "reviewCount": 189,
+      "badge": null,
+      "isNew": false,
+      "image": "img/p-round.webp",
+      "images": [
+        "img/p-round.webp",
+        "img/look2.webp",
+        "img/cat-eyewear-banner.webp"
+      ],
+      "colors": [
+        {
+          "name": "Gold",
+          "hex": "#C8A165"
+        },
+        {
+          "name": "Silver",
+          "hex": "#B9B9C2"
+        }
+      ],
+      "fit": "Square · Heart",
+      "tryOn": {
+        "type": "glasses",
+        "model": "models/glasses/aria-round.glb",
+        "offset": [
+          0,
+          0.4,
+          -0.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 0.88
+      }
+    },
+    {
+      "id": "rosa-square",
+      "name": "Rosa Oversized",
+      "category": "eyewear",
+      "subcategory": "Sunglasses",
+      "price": 118,
+      "oldPrice": null,
+      "rating": 4.5,
+      "reviewCount": 97,
+      "badge": "New",
+      "isNew": true,
+      "image": "img/p-rose.webp",
+      "images": [
+        "img/p-rose.webp",
+        "img/look1.webp",
+        "img/cat-eyewear-banner.webp"
+      ],
+      "colors": [
+        {
+          "name": "Rose Clear",
+          "hex": "#F0B6C4"
+        },
+        {
+          "name": "Champagne",
+          "hex": "#E6CFA5"
+        }
+      ],
+      "fit": "Round · Oval · Heart",
+      "tryOn": {
+        "type": "glasses",
+        "model": "models/glasses/rosa-square.glb",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "lou-hoops",
+      "name": "Lou Chunky Hoops",
+      "category": "earrings",
+      "subcategory": "Hoops",
+      "price": 64,
+      "oldPrice": null,
+      "rating": 4.9,
+      "reviewCount": 530,
+      "badge": "Bestseller",
+      "isNew": false,
+      "image": "img/p-hoops.webp",
+      "images": [
+        "img/p-hoops.webp",
+        "img/look3.webp",
+        "img/look2.webp"
+      ],
+      "colors": [
+        {
+          "name": "18k Gold",
+          "hex": "#D4AF6A"
+        },
+        {
+          "name": "Silver",
+          "hex": "#C9C9D1"
+        }
+      ],
+      "fit": "All face shapes",
+      "tryOn": {
+        "type": "earrings",
+        "model": "models/earrings/lou-hoops.glb",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "perla-drops",
+      "name": "Perla Drop Earrings",
+      "category": "earrings",
+      "subcategory": "Pearls",
+      "price": 72,
+      "oldPrice": null,
+      "rating": 4.8,
+      "reviewCount": 221,
+      "badge": null,
+      "isNew": true,
+      "image": "img/p-pearl.webp",
+      "images": [
+        "img/p-pearl.webp",
+        "img/look2.webp"
+      ],
+      "colors": [
+        {
+          "name": "Pearl / Gold",
+          "hex": "#F3ECE2"
+        }
+      ],
+      "fit": "Oval · Long",
+      "tryOn": {
+        "type": "earrings",
+        "model": "models/earrings/perla-drops.glb",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "fleur-pendant",
+      "name": "Fleur Pendant Necklace",
+      "category": "necklaces",
+      "subcategory": "Pendants",
+      "price": 84,
+      "oldPrice": null,
+      "rating": 4.9,
+      "reviewCount": 344,
+      "badge": "Loved",
+      "isNew": false,
+      "image": "img/p-flower.webp",
+      "images": [
+        "img/p-flower.webp",
+        "img/hero.webp",
+        "img/look3.webp"
+      ],
+      "colors": [
+        {
+          "name": "Gold / White",
+          "hex": "#D4AF6A"
+        }
+      ],
+      "fit": "All necklines",
+      "tryOn": {
+        "type": "necklace",
+        "model": "models/necklaces/fleur-pendant.glb",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "trio-layered",
+      "name": "Trio Layered Chains",
+      "category": "necklaces",
+      "subcategory": "Layered",
+      "price": 98,
+      "oldPrice": 120,
+      "rating": 4.7,
+      "reviewCount": 156,
+      "badge": null,
+      "isNew": false,
+      "image": "img/p-layered.webp",
+      "images": [
+        "img/p-layered.webp",
+        "img/look3.webp"
+      ],
+      "colors": [
+        {
+          "name": "Gold",
+          "hex": "#D4AF6A"
+        }
+      ],
+      "fit": "V-neck · Crew",
+      "tryOn": {
+        "type": "necklace",
+        "model": "models/necklaces/trio-layered.glb",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "velvet-berry",
+      "name": "Velvet Berry Lipstick",
+      "category": "makeup",
+      "subcategory": "Lips",
+      "price": 32,
+      "oldPrice": null,
+      "rating": 4.8,
+      "reviewCount": 902,
+      "badge": "AI Match",
+      "isNew": false,
+      "image": "img/colors/velvet-berry-berry.webp",
+      "images": [
+        "img/colors/velvet-berry-berry.webp",
+        "img/look1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Berry",
+          "hex": "#9E1F4B",
+          "image": "img/colors/velvet-berry-berry.webp"
+        },
+        {
+          "name": "Cherry",
+          "hex": "#C21E36",
+          "image": "img/p-lipstick.webp"
+        },
+        {
+          "name": "Nude Rose",
+          "hex": "#C98A84",
+          "image": "img/colors/velvet-berry-nude-rose.webp"
+        }
+      ],
+      "fit": "Warm · Neutral · Cool",
+      "tryOn": {
+        "type": "lips"
+      }
+    },
+    {
+      "id": "glaze-gloss",
+      "name": "Glaze Lip Gloss Duo",
+      "category": "makeup",
+      "subcategory": "Gloss",
+      "price": 28,
+      "oldPrice": null,
+      "rating": 4.6,
+      "reviewCount": 318,
+      "badge": null,
+      "isNew": true,
+      "image": "img/colors/glaze-gloss-nude-rose.webp",
+      "images": [
+        "img/colors/glaze-gloss-nude-rose.webp",
+        "img/look3.webp",
+        "img/look1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Nude Rose",
+          "hex": "#D4808A",
+          "image": "img/colors/glaze-gloss-nude-rose.webp"
+        },
+        {
+          "name": "Cherry",
+          "hex": "#D02C4A",
+          "image": "img/colors/glaze-gloss-cherry.webp"
+        },
+        {
+          "name": "Coral",
+          "hex": "#E8795F",
+          "image": "img/colors/glaze-gloss-coral.webp"
+        }
+      ],
+      "fit": "All undertones",
+      "tryOn": {
+        "type": "lips",
+        "gloss": true
+      }
+    },
+    {
+      "id": "peach-blush",
+      "name": "Peach Glow Blush",
+      "category": "makeup",
+      "subcategory": "Cheeks",
+      "price": 30,
+      "oldPrice": null,
+      "rating": 4.7,
+      "reviewCount": 275,
+      "badge": null,
+      "isNew": false,
+      "image": "img/p-blush.webp",
+      "images": [
+        "img/p-blush.webp",
+        "img/look2.webp",
+        "img/look1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Peach",
+          "hex": "#F49A86",
+          "image": "img/p-blush.webp"
+        },
+        {
+          "name": "Petal",
+          "hex": "#EE8FA8",
+          "image": "img/colors/peach-blush-petal.webp"
+        },
+        {
+          "name": "Mauve",
+          "hex": "#C27E92",
+          "image": "img/colors/peach-blush-mauve.webp"
+        }
+      ],
+      "fit": "Fair · Medium · Deep",
+      "tryOn": {
+        "type": "blush"
+      }
+    },
+    {
+      "id": "dusk-palette",
+      "name": "Dusk Rose Eye Palette",
+      "category": "makeup",
+      "subcategory": "Eyes",
+      "price": 46,
+      "oldPrice": 54,
+      "rating": 4.8,
+      "reviewCount": 188,
+      "badge": null,
+      "isNew": false,
+      "image": "img/p-palette.webp",
+      "images": [
+        "img/p-palette.webp",
+        "img/look1.webp"
+      ],
+      "colors": [
+        {
+          "name": "Rose",
+          "hex": "#B9707E",
+          "image": "img/p-palette.webp"
+        },
+        {
+          "name": "Bronze",
+          "hex": "#9A6A48",
+          "image": "img/colors/dusk-palette-bronze.webp"
+        },
+        {
+          "name": "Mauve",
+          "hex": "#8E6177",
+          "image": "img/colors/dusk-palette-mauve.webp"
+        }
+      ],
+      "fit": "All eye shapes",
+      "tryOn": {
+        "type": "eyes"
+      }
+    },
+    {
+      "id": "petal-ring",
+      "name": "Petal Pink Stone Ring",
+      "category": "rings",
+      "subcategory": "Gemstone",
+      "price": 58,
+      "oldPrice": null,
+      "rating": 4.6,
+      "reviewCount": 74,
+      "badge": null,
+      "isNew": true,
+      "image": "img/p-ring.webp",
+      "images": [
+        "img/p-ring.webp",
+        "img/look2.webp"
+      ],
+      "colors": [
+        {
+          "name": "Gold / Pink",
+          "hex": "#D4AF6A"
+        }
+      ],
+      "fit": "Sizes 5–9",
+      "tryOn": null
+    },
+    {
+      "id": "nacre-clip",
+      "name": "Nacre Pearl Claw Clip",
+      "category": "hair",
+      "subcategory": "Claw clips",
+      "price": 26,
+      "oldPrice": null,
+      "rating": 4.5,
+      "reviewCount": 129,
+      "badge": null,
+      "isNew": false,
+      "image": "img/p-clip.webp",
+      "images": [
+        "img/p-clip.webp",
+        "img/look3.webp"
+      ],
+      "colors": [
+        {
+          "name": "Gold / Pearl",
+          "hex": "#E9DCC7"
+        }
+      ],
+      "fit": "Medium · Thick hair",
+      "tryOn": null
+    }
+  ]
+}
